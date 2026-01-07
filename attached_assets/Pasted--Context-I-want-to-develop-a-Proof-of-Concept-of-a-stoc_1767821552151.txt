@@ -1,0 +1,48 @@
+<Context>
+I want to develop a Proof of Concept of a stock price alert that notifies  me as long-term investor when there is an important discount in a stock and represents
+ good opportunity to buy; therefore enhance my average unit cost.
+
+On the other hand, I want that this proof of concept also notifies me when a stock has reach a certain price target and could represent a good opportunity to sell.
+I already designed the solution and provided a diagram that you can take as context.
+Also, I attached a technical report that explains my arguments over the chosen tech stack for this app.
+</Context>
+
+<Objective>
+Create a web app that can help me to track stock prices in the market following the initial requirements:
+
+
+
+1.Frontend —>  Single Page Application, which is the main UI from where I can search for stocks, show my stock’s watchlist, shows my stocks configured alerts, shows a chart with price timeline and shows a button to create a new alert.
+(You can use the image I attached from StockAlarm  web app as reference of layout design)
+2. Backend —> Intial skeleton project code to setup and run a Node.js server that supports Express to implement CRUD API operations over stock’s watchlist and Price Target Alerts
+3. Scheduler —> Initial code to setup periodic polling to  Financial Modeling Prep API and retrieve stocks information and current prices
+4. Telegram Bot —> Initial code to setup a Telegram bot to send notifications over to user
+5. Database —> Basic CRUD code to persist Stocks and Alerts
+6. Stock API —> Initial Setup code to interact with Financial Modeling Prep (FMP) libraries and their API
+7. Hosting —> A convenient .env file for my env vars that will be hosted in Railway
+
+Additional requirements:
+For Stocks schema, implement name and ticker
+For Alert schema, use AlertType, Direction, Target
+
+For frontend:
+White background
+Blue elements
+
+</Objective>
+
+<Constraints>
+Use the following tech stack to setup my project:
+
+- **Backend:** Node.js + Express  
+- **Scheduler:** node-cron  
+- **Frontend Web App: ** Vue.js + Chart.js  
+- **Alerts:** Telegram Bot  
+- **Database:** SQLite  
+- **Stock API:** Financial Modeling Prep (FMP)  
+- **Hosting:** Railway
+
+As this is a proof of concept app, I don’t need any authentication flow implementation. Skip it.
+
+</Constraints>
+
